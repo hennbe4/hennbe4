@@ -1,16 +1,44 @@
-## Hi there 👋
+<div align="center">
+  <h1>🛡️ HennBe4 — Tech, Cyber Awareness & IT Infrastructure</h1>
+  <p>
+    <strong>Edukasi Keamanan Siber, Infrastruktur IT, Software & Utilitas Web Client-Side</strong>
+  </p>
+  <p>
+    <a href="https://hennbe4.web.id">🌐 Kunjungi Blog Utama</a> •
+    <a href="https://github.io">🔐 Security Headers Generator</a>
+  </p>
+</div>
 
-<!--
-**hennbe4/hennbe4** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+### 👋 Tentang HennBe4
+**HennBe4** adalah publikasi dan laboratorium kecil pengembangan alat bantu (*webtools*) yang berfokus pada literasi keamanan digital (*Cyber Awareness*), arsitektur jaringan, serta utilitas keamanan berbasis browser (*100% client-side* tanpa menyimpan data pengguna di server).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌍 **Situs Resmi:** [www.hennbe4.web.id](https://hennbe4.web.id)
+- 🔒 **Standar Keamanan Web:** Terverifikasi **SecurityHeaders Grade A+** & **Google Safe Browsing**
+- 🛠️ **Fokus Teknologi:** Cyber Security, Jaringan Komputer (IPv4/CIDR), Cloud/CDN (Cloudflare), dan Web Utilities
+
+---
+
+### 🧰 Ekosistem Webtools & Open Source
+Beberapa alat bantu interaktif yang dikembangkan untuk membantu pengguna dan praktisi IT:
+
+| Nama Tool | Deskripsi Singkat | Akses |
+| :--- | :--- | :--- |
+| **HTTP Security Headers Generator** | Generator konfigurasi *Response Headers* (HSTS, CSP, XFO, Permissions-Policy) untuk Cloudflare, Nginx, & Apache. | [Buka Tool (GitHub Pages)](https://github.io) |
+| **Subnet & CIDR IP Calculator** | Kalkulator Network ID, Broadcast, Subnet Mask, Wildcard, dan rentang Host IPv4 secara instan. | [Buka di HennBe4](https://hennbe4.web.id) |
+| **Cek Hash File & Password** | Verifikasi integritas checksum file serta generator kata sandi kuat berbasis browser. | [Buka di HennBe4](https://hennbe4.web.id) |
+| **Cek Link Phishing & EXIF Stripper** | Pemeriksa tautan mencurigakan dan penghapus metadata lokasi (EXIF) foto sebelum dibagikan. | [Buka di HennBe4](https://hennbe4.web.id) |
+
+---
+
+### 📌 Topik Utama di Blog
+- **Cyber Security & Awareness:** Perlindungan akun, deteksi *phishing*, privasi data, dan pengerasan (*hardening*) keamanan web.
+- **Infrastruktur IT & Jaringan:** Konfigurasi DNS, Cloudflare, subnetting IPv4, dan pemecahan masalah (*troubleshooting*) jaringan.
+- **Software & AI:** Panduan praktis perangkat lunak, otomasi ringan, dan pemanfaatan kecerdasan buatan.
+
+---
+
+<div align="center">
+  <sub>Dikembangkan dan dikelola oleh <strong>HennBe4</strong> · <a href="https://hennbe4.web.id">hennbe4.web.id</a></sub>
+</div>
