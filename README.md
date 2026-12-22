@@ -9,7 +9,17 @@
   </p>
 </div>
 
-**<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1d4ed8,100:0284c7&height=160&section=header&text=HennBe4&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Tech,%20Cyber%20Awareness%20%26%20IT%20Infrastructure&descAlignY=62&descSize=15" width="100%" alt="HennBe4 Banner" />**
+```mermaid
+flowchart LR
+    A["Client & Webtools<br/>HTTPS / TLS 1.3"] -->|Filtered Traffic| B["Cloudflare WAF & Edge<br/>Grade A+ Protected"]
+    B -->|Zero-Trust Routing| C["Core IT Infra & DNS<br/>Blogger & GitHub Pages"]
+    C -->|Automated Sync| D["Logs & Backup<br/>RSS & Audit Pipeline"]
+
+    style A fill:#1e293b,stroke:#3b82f6,stroke-width:2px,color:#f8fafc
+    style B fill:#0f172a,stroke:#38bdf8,stroke-width:2px,color:#f8fafc
+    style C fill:#1e293b,stroke:#22c55e,stroke-width:2px,color:#f8fafc
+    style D fill:#1e293b,stroke:#a855f7,stroke-width:2px,color:#f8fafc
+```
 
 ---
 
