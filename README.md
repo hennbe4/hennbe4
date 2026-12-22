@@ -9,7 +9,7 @@
   </p>
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1d4ed8,100:0284c7&height=160&section=header&text=HennBe4&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Tech,%20Cyber%20Awareness%20%26%20IT%20Infrastructure&descAlignY=62&descSize=15" width="100%" alt="HennBe4 Banner" />
+**<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1d4ed8,100:0284c7&height=160&section=header&text=HennBe4&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Tech,%20Cyber%20Awareness%20%26%20IT%20Infrastructure&descAlignY=62&descSize=15" width="100%" alt="HennBe4 Banner" />**
 
 ---
 
