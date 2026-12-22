@@ -41,11 +41,11 @@ Beberapa alat bantu interaktif yang dikembangkan untuk membantu pengguna dan pra
 ---
 
 ### 📰 Artikel Terbaru di HennBe4
-<!-- BLOG-POST-LIST:START -->- [Satu Orang IT Pegang Semua Sistem: Risiko Tersembunyi dan Cara Mengatasinya](https://www.hennbe4.web.id/2026/12/satu-orang-it-pegang-semua-sistem.html) — *22 Dec 2026*
-- [Memahami Kecepatan dan Perbedaan NVMe Gen 3 dan 4 Sebelum Upgrade SSD](https://www.hennbe4.web.id/2026/12/perbedaan-nvme-gen-3-dan-4.html) — *21 Dec 2026*
-- [Laporan Tren &amp; Perbandingan Layanan AI serta Operator Digital Minggu Ini](https://www.hennbe4.web.id/2026/12/laporan-tren-dan-perbandingan.html) — *20 Dec 2026*
-- [7 Cara Memanfaatkan AI untuk Mempercepat Pekerjaan Harian Anda](https://www.hennbe4.web.id/2026/12/cara-memanfaatkan-ai-untuk-mempercepat-pekerjaan.html) — *19 Dec 2026*
-- [Kuis Teknologi Informasi dan Komunikasi &lpar;TIK&rpar;: Uji Wawasan Digital Anda!](https://www.hennbe4.web.id/2026/12/kuis-teknologi-informasi-dan-komunikasi.html) — *19 Dec 2026*
+<!-- BLOG-POST-LIST:START --><li><a href="https://www.hennbe4.web.id/2026/12/satu-orang-it-pegang-semua-sistem.html">Satu Orang IT Pegang Semua Sistem: Risiko Tersembunyi dan Cara Mengatasinya</a> — <em>22 Dec 2026</em></li>
+<li><a href="https://www.hennbe4.web.id/2026/12/perbedaan-nvme-gen-3-dan-4.html">Memahami Kecepatan dan Perbedaan NVMe Gen 3 dan 4 Sebelum Upgrade SSD</a> — <em>21 Dec 2026</em></li>
+<li><a href="https://www.hennbe4.web.id/2026/12/laporan-tren-dan-perbandingan.html">Laporan Tren &amp; Perbandingan Layanan AI serta Operator Digital Minggu Ini</a> — <em>20 Dec 2026</em></li>
+<li><a href="https://www.hennbe4.web.id/2026/12/cara-memanfaatkan-ai-untuk-mempercepat-pekerjaan.html">7 Cara Memanfaatkan AI untuk Mempercepat Pekerjaan Harian Anda</a> — <em>19 Dec 2026</em></li>
+<li><a href="https://www.hennbe4.web.id/2026/12/kuis-teknologi-informasi-dan-komunikasi.html">Kuis Teknologi Informasi dan Komunikasi &lpar;TIK&rpar;: Uji Wawasan Digital Anda!</a> — <em>19 Dec 2026</em></li>
 <!-- BLOG-POST-LIST:END -->
 
 ---
