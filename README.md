@@ -21,8 +21,6 @@ flowchart LR
     style D fill:#1e293b,stroke:#a855f7,stroke-width:2px,color:#f8fafc
 ```
 
-<img src="https://raw.https://githubusercontent.comhennbe4/main/pipeline-anim.svg" alt="HennBe4 IT Pipeline" width="100%" />
-
 ---
 
 ### 👋 Tentang HennBe4
