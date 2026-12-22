@@ -4,8 +4,8 @@
     <strong>Edukasi Keamanan Siber, Infrastruktur IT, Software & Utilitas Web Client-Side</strong>
   </p>
   <p>
-    <a href="https://hennbe4.web.id">🌐 Kunjungi Blog Utama</a> •
-    <a href="https://github.io">🔐 Security Headers Generator</a>
+    <a href="https://www.hennbe4.web.id/p/webtools-keamanan.html">🌐 Kunjungi Blog Utama</a> •
+    <a href="https://www.github.io">🔐 Security Headers Generator</a>
   </p>
 </div>
 
@@ -14,7 +14,7 @@
 ### 👋 Tentang HennBe4
 **HennBe4** adalah publikasi dan laboratorium kecil pengembangan alat bantu (*webtools*) yang berfokus pada literasi keamanan digital (*Cyber Awareness*), arsitektur jaringan, serta utilitas keamanan berbasis browser (*100% client-side* tanpa menyimpan data pengguna di server).
 
-- 🌍 **Situs Resmi:** [www.hennbe4.web.id](https://hennbe4.web.id)
+- 🌍 **Situs Resmi:** [www.hennbe4.web.id](https://www,hennbe4.web.id)
 - 🔒 **Standar Keamanan Web:** Terverifikasi **SecurityHeaders Grade A+** & **Google Safe Browsing**
 - 🛠️ **Fokus Teknologi:** Cyber Security, Jaringan Komputer (IPv4/CIDR), Cloud/CDN (Cloudflare), dan Web Utilities
 
@@ -26,9 +26,9 @@ Beberapa alat bantu interaktif yang dikembangkan untuk membantu pengguna dan pra
 | Nama Tool | Deskripsi Singkat | Akses |
 | :--- | :--- | :--- |
 | **HTTP Security Headers Generator** | Generator konfigurasi *Response Headers* (HSTS, CSP, XFO, Permissions-Policy) untuk Cloudflare, Nginx, & Apache. | [Buka Tool (GitHub Pages)](https://github.io) |
-| **Subnet & CIDR IP Calculator** | Kalkulator Network ID, Broadcast, Subnet Mask, Wildcard, dan rentang Host IPv4 secara instan. | [Buka di HennBe4](https://hennbe4.web.id) |
-| **Cek Hash File & Password** | Verifikasi integritas checksum file serta generator kata sandi kuat berbasis browser. | [Buka di HennBe4](https://hennbe4.web.id) |
-| **Cek Link Phishing & EXIF Stripper** | Pemeriksa tautan mencurigakan dan penghapus metadata lokasi (EXIF) foto sebelum dibagikan. | [Buka di HennBe4](https://hennbe4.web.id) |
+| **Subnet & CIDR IP Calculator** | Kalkulator Network ID, Broadcast, Subnet Mask, Wildcard, dan rentang Host IPv4 secara instan. | [Buka di HennBe4](https://hennbe4.web.id/p/ip-calculator.html) |
+| **Cek Hash File & Password** | Verifikasi integritas checksum file serta generator kata sandi kuat berbasis browser. | [Buka di HennBe4](https://hennbe4.web.id/p/file-hash-generator.html) |
+| **Cek Link Phishing & EXIF Stripper** | Pemeriksa tautan mencurigakan dan penghapus metadata lokasi (EXIF) foto sebelum dibagikan. | [Buka di HennBe4](https://hennbe4.web.id/p/cek-keamanan-tautan.html) |
 
 ---
 
