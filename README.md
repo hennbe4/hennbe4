@@ -9,7 +9,8 @@
   </p>
 </div>
 
-![HennBe4 IT Infrastructure & Security Pipeline](infra-flow.svg)
+<img src="https://raw. https://githubusercontent.comhennbe4/main/infra-flow.svg" alt="HennBe4 IT Infrastructure" width="100%" />
+
 ---
 
 ### 👋 Tentang HennBe4
