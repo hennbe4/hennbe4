@@ -22,3 +22,6 @@ jobs:
           comment_tag_name: "BLOG-POST-LIST"
           date_format: "dd mmm yyyy"
           template: "- [$title]($url) — *$date*$newline"
+          template: "- [$title]($url) — *$date*$newline"
+          escape_characters: true
+
