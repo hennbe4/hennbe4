@@ -40,6 +40,12 @@ Beberapa alat bantu interaktif yang dikembangkan untuk membantu pengguna dan pra
 
 ---
 
+### 📰 Artikel Terbaru di HennBe4
+<!-- BLOG-POST-LIST:START -->
+<!-- BLOG-POST-LIST:END -->
+
+---
+
 <div align="center">
   <sub>Dikembangkan dan dikelola oleh <strong>HennBe4</strong> · <a href="https://hennbe4.web.id">hennbe4.web.id</a></sub>
 </div>
