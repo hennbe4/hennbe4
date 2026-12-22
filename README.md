@@ -9,7 +9,7 @@
   </p>
 </div>
 
-<img src="https://raw. https://githubusercontent.comhennbe4/main/infra-flow.svg" alt="HennBe4 IT Infrastructure" width="100%" />
+![Arsitektur IT HennBe4](infra-arch.svg)
 
 ---
 
