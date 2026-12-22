@@ -4,8 +4,8 @@
     <strong>Edukasi Keamanan Siber, Infrastruktur IT, Software & Utilitas Web Client-Side</strong>
   </p>
   <p>
-    <a href="https://www.hennbe4.web.id/p/webtools-keamanan.html">🌐 Kunjungi Blog Utama</a> •
-    <a href="https://www.github.io">🔐 Security Headers Generator</a>
+    <a href="https://www.hennbe4.web.id/">🌐 Kunjungi Blog Utama</a> •
+    <a href="https://www.github.io/hennbe4">🔐 Security Headers Generator</a>
   </p>
 </div>
 
