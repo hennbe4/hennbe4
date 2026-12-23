@@ -5,6 +5,7 @@
   </p>
   <p>
     <a href="https://www.hennbe4.web.id/">🌐 Kunjungi Blog Utama</a> •
+    <br />
     <a href="https://github.io">🔐 Security Headers Generator</a>
   </p>
 </div>
